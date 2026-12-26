@@ -368,7 +368,7 @@ section{padding:var(--pad) 0;}
 }
 
 /* ---------- articles and the privacy policy ---------- */
-.article-page{position:relative;}
+.article-page{position:relative;isolation:isolate;} /* isolate keeps the dark band above the page background */
 .article-page::before{content:"";position:absolute;inset:0 0 auto;height:430px;z-index:-1;}
 .article{--u-bg:var(--paper-alt);--u-line:var(--accent);--u-ink:var(--accent);
   max-width:820px;width:calc(100% - 56px);margin:calc(var(--top) + var(--gap)) auto var(--pad);padding:clamp(32px, 6svh, 60px) 64px;
