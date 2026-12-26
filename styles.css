@@ -182,9 +182,6 @@ p{margin:0 0 1.1em;}
 .home-hub > .hub-tiles{flex:1;display:flex;}
 .hub-hero{margin-bottom:calc(var(--gap) * 1.3);}
 .hub-hero h1{font-size:clamp(2.1rem, min(7.3vw, 11.5svh), 7.5rem);letter-spacing:-0.05em;line-height:1;max-width:11em;margin-bottom:0.34em;}
-.hub-contact{display:flex;flex-wrap:wrap;gap:14px 30px;color:var(--on-dark);}
-.hub-contact{padding-bottom:calc(var(--gap) * 0.6);border-bottom:1px solid rgba(255,240,234,0.3);}
-.hub-contact strong{font-weight:600;}
 .hub-grid{display:grid;grid-template-columns:repeat(4, 1fr);grid-auto-rows:1fr;gap:clamp(10px, 2svh, 18px);width:100%;}
 .hub-tile{
   position:relative;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;
@@ -477,17 +474,26 @@ a.address{display:inline-block;color:inherit;text-decoration:underline;text-deco
 .footer-visit h4{font-size:1.15rem;margin-bottom:8px;}
 .footer-visit a.address{font-weight:600;}
 .footer-visit .hours{max-width:none;}
-.hours-note{font-size:0.9rem;}
-.hours-note span{white-space:nowrap;}
 .hours .closed{margin-top:4px;padding-top:8px;border-top:1px solid color-mix(in srgb, currentColor 22%, transparent);font-size:0.92em;}
 .hours .closed dd{font-weight:500;text-align:right;}
 .card .hours{max-width:20rem;}
 .hours div{gap:10px;}
 .hours dt{white-space:nowrap;}
-@media (min-width: 701px){ .hub-contact .hours-note{order:1;flex-basis:100%;margin-top:-6px;} }
-@media (max-width: 700px){ .hub-contact .hours-note{font-size:0.84rem;} .card .hours{font-size:1rem;} }
+@media (max-width: 700px){ .card .hours{font-size:1rem;} }
 @media (max-width: 374px){ .hours dt{white-space:normal;} }
-.hub-contact{align-items:baseline;}
+/* homepage: phone, hours and closures in one panel, like Visit in the footer */
+.hub-info{max-width:26rem;margin:0;padding:14px 20px;border-radius:var(--radius-sm);background:color-mix(in srgb, var(--ivory) 8%, var(--base));box-shadow:inset 0 0 0 1px rgba(255,240,234,0.16);color:var(--ivory);font-size:0.95rem;line-height:1.4;}
+.hub-info .closed .urgent-note{font-weight:700;}
+@media (min-width: 1000px){
+  .hub-hero{display:flex;align-items:center;justify-content:space-between;gap:40px;}
+  /* sized so the headline stays on two lines beside the panel */
+  .hub-hero h1{font-size:min(11.5svh, (min(100vw, var(--wrap)) - 24rem - 96px) / 9.2);margin-bottom:0;}
+  .hub-info{flex:0 0 24rem;}
+}
+@media (max-width: 700px){
+  .hub-info{max-width:none;padding:9px 16px;gap:2px;font-size:0.92rem;line-height:1.3;}
+  .hub-info .closed{margin-top:3px;padding-top:5px;}
+}
 .footer-visit > :last-child{margin-bottom:0;}
 .footer-bottom{font-size:0.88rem;padding-top:8px;padding-bottom:22px;}
 
@@ -570,7 +576,6 @@ a.address{display:inline-block;color:inherit;text-decoration:underline;text-deco
   .hub-hero{margin-bottom:12px;}
   .hub-hero h1{font-size:clamp(1.8rem, 8.6vw, 2.5rem);line-height:1.02;margin-bottom:0.35em;}
   .hub-grid{gap:9px;}
-  .hub-contact{gap:5px 20px;font-size:0.95rem;}
   .hub-tile{padding:11px 15px;}
   .hub-title{font-size:1.2rem;}
   .hub-desc{font-size:0.88rem;line-height:1.35;margin-top:4px;}
@@ -630,7 +635,6 @@ form:has(> .form-paused) .form-soon strong{color:#2F2624;}
   .not-phone{display:none !important;}
   .hub-grid{gap:14px;}
   .hub-news{margin-top:14px;}
-  .hub-contact{padding-bottom:12px;}
   .hub-hero{margin-bottom:14px;}
   .footer-visit{margin-top:4px;}
   /* Order a Repeat: the whole email box fits on the first screen */
