@@ -32,7 +32,7 @@
   --ink-soft:#5E4442;
   --white:#FFFFFF;
 
-  --font:"Hanken Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font:"Hanken Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   --radius:22px;
   --radius-sm:14px;
   --ease:cubic-bezier(0.16, 1, 0.3, 1);
@@ -155,6 +155,22 @@ p{margin:0 0 1.1em;}
 .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
 .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
 .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ---------- language: English / Chinese ---------- */
+.lang-toggle{
+  position:relative;display:flex;flex:none;margin-left:10px;padding:3px;border:0;border-radius:999px;
+  background:rgba(255,240,234,0.12);color:var(--ivory);font:600 0.85rem/1 var(--font);cursor:pointer;
+}
+.lang-toggle::after{content:"";position:absolute;inset:-6px 0;}
+.lang-toggle span{padding:8px 10px;border-radius:999px;white-space:nowrap;}
+html:not([lang^="zh"]) .lang-toggle span:first-child, html[lang^="zh"] .lang-toggle span:last-child{background:var(--ivory);color:var(--accent);}
+@media (min-width: 861px){ .site-nav{margin-left:auto;} }
+@media (min-width: 861px) and (max-width: 1000px){ .site-nav a{padding:10px 9px;} }
+@media (max-width: 860px){ .lang-toggle{margin:0 8px 0 auto;} }
+@media (max-width: 374px){ .lang-toggle{font-size:0.8rem;} .lang-toggle span{padding:8px 7px;} }
+/* Chinese needs normal letter spacing and a little more line height */
+html[lang^="zh"] :is(h1, h2, h3, h4){letter-spacing:0;line-height:1.25;}
+html[lang^="zh"]:not(.lang-ready) body{visibility:hidden;}
 
 /* ---------- buttons ---------- */
 .btn{
@@ -485,7 +501,7 @@ a.address{display:inline-block;color:inherit;text-decoration:underline;text-deco
 .hours div{gap:10px;}
 .hours dt{white-space:nowrap;}
 @media (max-width: 700px){ .card .hours{font-size:1rem;} }
-@media (max-width: 374px){ .hours dt{white-space:normal;} }
+@media (max-width: 374px){ .hours dt{white-space:normal;} .header-inner .brand-logo{height:26px;} }
 .footer-visit > :last-child{margin-bottom:0;}
 .footer-bottom{font-size:0.88rem;padding-top:8px;padding-bottom:22px;}
 

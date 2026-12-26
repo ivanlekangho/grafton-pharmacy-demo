@@ -1,3 +1,55 @@
+// English / Chinese button. The Chinese text lives in zh.js.
+(function () {
+  var root = document.documentElement, button = document.getElementById('langToggle');
+  var words = window.ZH || {}, saved = [];
+  var tidy = function (s) { return s.replace(/\s+/g, ' ').trim(); };
+
+  // Swaps the text of one element, keeping its links and line breaks in place
+  function swapText(el) {
+    var nodes = Array.prototype.slice.call(el.childNodes), parts = [], hasText = false;
+    var key = tidy(nodes.map(function (n) {
+      if (n.nodeType === 3) { if (n.data.trim()) hasText = true; return n.data; }
+      if (n.nodeType === 1) { parts.push(n); return '{' + (parts.length - 1) + '}'; }
+      return '';
+    }).join(''));
+    if (!hasText || !words[key]) return;
+    saved.push(function () { el.replaceChildren.apply(el, nodes); });
+    el.replaceChildren.apply(el, words[key].split(/(\{\d\})/).map(function (bit) {
+      var m = /^\{(\d)\}$/.exec(bit);
+      return m ? parts[m[1]] : document.createTextNode(bit);
+    }));
+  }
+
+  function toChinese() {
+    document.querySelectorAll('title, body *:not(script):not(svg):not(svg *)').forEach(function (el) {
+      if (el.closest('.lang-toggle')) return;
+      ['aria-label', 'alt', 'placeholder'].forEach(function (name) {
+        var old = el.getAttribute(name);
+        if (!old || !words[old]) return;
+        saved.push(function () { el.setAttribute(name, old); });
+        el.setAttribute(name, words[old]);
+      });
+      swapText(el);
+    });
+  }
+
+  function setLanguage(zh) {
+    if (zh) toChinese();
+    else while (saved.length) saved.pop()();
+    root.lang = zh ? 'zh-Hans' : 'en';
+    root.classList.add('lang-ready');
+    if (button) button.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+    window.dispatchEvent(new Event('resize')); // redraws the glass at the new sizes
+  }
+
+  if (root.lang !== 'en') setLanguage(true);
+  if (button) button.addEventListener('click', function () {
+    var zh = root.lang === 'en';
+    setLanguage(zh);
+    try { localStorage.setItem('lang', zh ? 'zh' : 'en'); } catch (e) {}
+  });
+})();
+
 document.addEventListener('DOMContentLoaded', function () {
   // Phone menu
   var toggle = document.getElementById('navToggle');
