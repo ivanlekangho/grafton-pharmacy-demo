@@ -13,8 +13,6 @@ window.ZH = {
   'Contact': '联系',
   'Menu': '菜单',
   'Close': '关闭',
-  'Site': '网站导航',
-  'Pharmacy': '药房',
   'About Us': '关于我们',
   'Privacy Policy': '隐私政策',
   'Visit': '到店',
