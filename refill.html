@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Demo only: remove the next line when the site goes live -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5E2126">
+<meta name="format-detection" content="telephone=no">
+<title>Order a Repeat Prescription — Grafton Pharmacy</title>
+<meta name="description" content="Order a repeat prescription from Grafton Pharmacy by email. Please allow up to 2 working days. For anything urgent, call 09 307 1330.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner gl">
+    <a href="index.html" class="brand"><img src="assets/logo.png" alt="Grafton Pharmacy" class="brand-logo"></a>
+    <nav class="site-nav" id="siteNav">
+      <a href="refill.html" class="active" aria-current="page">Order a Repeat</a>
+      <a href="services.html">Services</a>
+      <a href="clinical-trials.html">Clinical Trials</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="screen">
+<section class="hero hero-form">
+  <div class="wrap form-layout">
+    <div class="hero-inner">
+    <p class="eyebrow-plain">Order a repeat</p>
+    <h1>Request a Repeat Prescription.</h1>
+    <p class="lede">Email your request straight to our dispensary team.</p>
+    <p class="lede">Please allow up to 2 working days.</p>
+    </div>
+    <div class="form-col email-first">
+    <div class="card">
+      <h3>Email Us Your Repeat</h3>
+      <p>For now, please email <a href="mailto:disp@graftonrx.co.nz?subject=Repeat%20prescription%20request&amp;body=Full%20name%3A%0D%0AAddress%3A%0D%0APhone%20number%3A%0D%0ANHI%20%28optional%29%3A%0D%0APrescription%20number%20or%20medicine%3A%0D%0APickup%20in%20store%20or%20courier%20delivery%3A%0D%0A">disp@graftonrx.co.nz</a>.</p>
+      <a href="mailto:disp@graftonrx.co.nz?subject=Repeat%20prescription%20request&amp;body=Full%20name%3A%0D%0AAddress%3A%0D%0APhone%20number%3A%0D%0ANHI%20%28optional%29%3A%0D%0APrescription%20number%20or%20medicine%3A%0D%0APickup%20in%20store%20or%20courier%20delivery%3A%0D%0A" class="btn btn-primary">Email your request</a>
+      <p class="email-include">Please include:</p>
+      <ul class="email-list">
+        <li>Your full name and address</li>
+        <li>A phone number we can reach you on</li>
+        <li>Your NHI, if you know it</li>
+        <li>The prescription number or medicine name</li>
+        <li>Pickup in store or courier delivery</li>
+      </ul>
+      <p class="email-urgent">Need something urgently? Please call us on <a class="urgent-note" href="tel:+6493071330">09 307 1330</a></p>
+    </div>
+
+    <!-- Form paused: nothing is sent yet. To switch it on, connect it to a real
+         sending service, then remove the "disabled" fieldset wrapper. -->
+    <form class="card">
+      <p class="form-soon">Online form <strong>coming soon</strong></p>
+      <fieldset class="form-paused form-two" disabled>
+      <div class="field">
+        <label for="fullname">Full name*</label>
+        <input type="text" id="fullname" name="fullname" required>
+      </div>
+      <div class="field">
+        <label for="address">Address*</label>
+        <input type="text" id="address" name="address" required>
+      </div>
+      <div class="field">
+        <label for="contact">Phone number or email*</label>
+        <input type="text" id="contact" name="contact" required>
+      </div>
+      <div class="field">
+        <label for="nhi">NHI (optional)</label>
+        <input type="text" id="nhi" name="nhi">
+      </div>
+      <div class="field">
+        <label for="rxref">Prescription Number or Medicine (optional)</label>
+        <input type="text" id="rxref" name="rxref" placeholder="e.g. as shown on your last repeat label">
+        <p class="hint">If you're not sure of the reference, the name of the medication is fine — we'll match it to your file.</p>
+      </div>
+      <fieldset>
+        <legend>Delivery*</legend>
+        <div class="radio-row">
+          <label><input type="radio" name="fulfilment" value="pickup" checked> Pickup in store</label>
+          <label><input type="radio" name="fulfilment" value="courier"> Courier delivery</label>
+        </div>
+      </fieldset>
+      <button type="submit" class="btn btn-primary">Send request</button>
+      </fieldset>
+    </form>
+
+    <div class="confirm-panel hidden" id="refillConfirm">
+      <h3>Request received</h3>
+      <p>Thanks — we've got your request and it's now with our dispensary team. We'll be in touch by phone or email once it's ready, usually within 2 working days.</p>
+      <p>Please call us if you do not hear back in time.</p>
+      <p class="hint">(Prototype note: in the live site this also triggers an automatic confirmation email to the patient and a copy to the dispensary inbox.)</p>
+    </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Grafton Pharmacy" class="footer-logo">
+      <p>A specialist dispensary in Grafton, supporting oncology, renal, and complex medication care.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Site</h4>
+      <a href="services.html">Services</a>
+      <a href="refill.html">Order a Repeat</a>
+      <a href="clinical-trials.html">Clinical Trials</a>
+      <a href="blog.html">Blog</a>
+    </div>
+    <div class="footer-col">
+      <h4>Pharmacy</h4>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <div class="footer-col">
+      <h4>Visit</h4>
+      <p><a class="address" href="https://www.google.com/maps/search/?api=1&amp;query=Grafton+Pharmacy%2C+29+Park+Road%2C+Grafton%2C+Auckland+1023">29 Park Road<br>Grafton, Auckland 1023</a></p>
+      <dl class="hours">
+        <div><dt>Mon&ndash;Fri</dt><dd>8am&ndash;6pm</dd></div>
+        <div><dt>Weekends</dt><dd>10am&ndash;1pm</dd></div>
+        <div><dt>Public Holidays</dt><dd>10am&ndash;1pm</dd></div>
+      </dl>
+      <p>Phone: <a class="urgent-note" href="tel:+6493071330">09 307 1330</a></p>
+      <p>Medical emergency? Dial <span class="urgent-note">111</span>.</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; 2026 Grafton Pharmacy. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

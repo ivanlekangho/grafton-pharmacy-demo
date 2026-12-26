@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Demo only: remove the next line when the site goes live -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5E2126">
+<meta name="format-detection" content="telephone=no">
+<title>Contact — Grafton Pharmacy</title>
+<meta name="description" content="Visit, call, or email Grafton Pharmacy. 29 Park Road, Grafton, Auckland 1023. Phone 09 307 1330. Opening hours and directions.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner gl">
+    <a href="index.html" class="brand"><img src="assets/logo.png" alt="Grafton Pharmacy" class="brand-logo"></a>
+    <nav class="site-nav" id="siteNav">
+      <a href="refill.html">Order a Repeat</a>
+      <a href="services.html">Services</a>
+      <a href="clinical-trials.html">Clinical Trials</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="screen">
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="eyebrow-plain">Contact</p>
+    <h1>Come In, Call, or Send a Message.</h1>
+    <p class="lede">For anything urgent, please call rather than emailing.</p>
+  </div>
+</section>
+
+<section class="overlap">
+  <div class="wrap cap-grid">
+    <div class="card gl">
+      <h3>Visit</h3>
+      <p><a class="address" href="https://www.google.com/maps/search/?api=1&amp;query=Grafton+Pharmacy%2C+29+Park+Road%2C+Grafton%2C+Auckland+1023">29 Park Road<br>Grafton, Auckland 1023</a></p>
+      <dl class="hours">
+        <div><dt>Mon&ndash;Fri</dt><dd>8am&ndash;6pm</dd></div>
+        <div><dt>Weekends</dt><dd>10am&ndash;1pm</dd></div>
+        <div><dt>Public Holidays</dt><dd>10am&ndash;1pm</dd></div>
+      </dl>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Grafton+Pharmacy%2C+29+Park+Road%2C+Grafton%2C+Auckland+1023" class="btn btn-outline" style="margin-top:0.6em;">View on Google Maps</a>
+    </div>
+    <div class="card gl">
+      <h3>Reach Us</h3>
+      <p style="color:var(--ink-soft)">Phone: <a class="urgent-note" href="tel:+6493071330">09 307 1330</a></p>
+      <p style="color:var(--ink-soft)">Email: <a href="mailto:disp@graftonrx.co.nz">disp@graftonrx.co.nz</a></p>
+      <p style="color:var(--ink-soft)">Medical emergency? Dial <span class="urgent-note">111</span>.</p>
+      <p style="color:var(--ink-soft)">Pharmaceutical sponsors &amp; CROs: see our <a href="clinical-trials.html">Clinical Trials page</a>.</p>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="screen">
+<section class="section-alt">
+  <div class="wrap form-layout">
+    <div class="section-head">
+      <h2>Send a Message</h2>
+      <p class="lede">For general questions — for repeats, see <a href="refill.html">Order a Repeat</a> instead.</p>
+    </div>
+    <div class="form-col email-first">
+    <div class="card">
+      <h3>Email Us Your Message</h3>
+      <p>For now, please email us and we'll get back to you.</p>
+      <a href="mailto:disp@graftonrx.co.nz" class="btn btn-primary">disp@graftonrx.co.nz</a>
+    </div>
+
+    <!-- Form paused: nothing is sent yet. To switch it on, connect it to a real
+         sending service, then remove the "disabled" fieldset wrapper. -->
+    <form class="card">
+      <p class="form-soon">Online form <strong>coming soon</strong></p>
+      <fieldset class="form-paused" disabled>
+      <div class="field">
+        <label for="cname">Name*</label>
+        <input type="text" id="cname" name="cname" required>
+      </div>
+      <div class="field">
+        <label for="cemail">Email or Phone*</label>
+        <input type="text" id="cemail" name="cemail" required>
+      </div>
+      <div class="field">
+        <label for="cmessage">Message*</label>
+        <textarea id="cmessage" name="cmessage" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send message</button>
+      </fieldset>
+    </form>
+    <div class="confirm-panel hidden" id="contactConfirm">
+      <h3>Message received</h3>
+      <p>Thanks for reaching out — we'll get back to you shortly.</p>
+    </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Grafton Pharmacy" class="footer-logo">
+      <p>A specialist dispensary in Grafton, supporting oncology, renal, and complex medication care.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Site</h4>
+      <a href="services.html">Services</a>
+      <a href="refill.html">Order a Repeat</a>
+      <a href="clinical-trials.html">Clinical Trials</a>
+      <a href="blog.html">Blog</a>
+    </div>
+    <div class="footer-col">
+      <h4>Pharmacy</h4>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <div class="footer-col">
+      <h4>Visit</h4>
+      <p><a class="address" href="https://www.google.com/maps/search/?api=1&amp;query=Grafton+Pharmacy%2C+29+Park+Road%2C+Grafton%2C+Auckland+1023">29 Park Road<br>Grafton, Auckland 1023</a></p>
+      <dl class="hours">
+        <div><dt>Mon&ndash;Fri</dt><dd>8am&ndash;6pm</dd></div>
+        <div><dt>Weekends</dt><dd>10am&ndash;1pm</dd></div>
+        <div><dt>Public Holidays</dt><dd>10am&ndash;1pm</dd></div>
+      </dl>
+      <p>Phone: <a class="urgent-note" href="tel:+6493071330">09 307 1330</a></p>
+      <p>Medical emergency? Dial <span class="urgent-note">111</span>.</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; 2026 Grafton Pharmacy. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
