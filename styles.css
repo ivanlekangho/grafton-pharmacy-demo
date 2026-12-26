@@ -212,6 +212,7 @@ p{margin:0 0 1.1em;}
 .hub-news{display:flex;align-items:center;gap:14px;min-height:46px;margin-top:clamp(10px, 2svh, 18px);padding:8px 22px 8px 14px;border-radius:var(--radius-sm);color:var(--ivory);text-decoration:none;line-height:1.3;}
 .hub-news .news-tag{flex:none;margin:0;}
 .hub-news-title{font-weight:600;}
+.hub-news-title time{margin-left:8px;font-size:0.92em;font-weight:400;white-space:nowrap;}
 .hub-news-more{margin-left:auto;flex:none;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;}
 @media (hover: hover){ .hub-news:hover .hub-news-more{text-decoration-thickness:2px;} }
 @media (max-width: 700px){
@@ -477,6 +478,7 @@ a.address{display:inline-block;color:inherit;text-decoration:underline;text-deco
 .footer-visit a.address{font-weight:600;}
 .footer-visit .hours{max-width:none;}
 .hours-note{font-size:0.9rem;}
+.hours-note span{white-space:nowrap;}
 .hours .closed{margin-top:4px;padding-top:8px;border-top:1px solid color-mix(in srgb, currentColor 22%, transparent);font-size:0.92em;}
 .hours .closed dd{font-weight:500;text-align:right;}
 .card .hours{max-width:20rem;}
@@ -625,7 +627,7 @@ form:has(> .form-paused) .form-soon strong{color:#2F2624;}
 }
 @media (max-width: 700px){
   /* class="not-phone" marks supporting text that phones leave out */
-  .not-phone, .hub-tile:not(.hub-tile-navy) .hub-desc{display:none !important;}
+  .not-phone{display:none !important;}
   .hub-grid{gap:14px;}
   .hub-news{margin-top:14px;}
   .hub-contact{padding-bottom:12px;}
